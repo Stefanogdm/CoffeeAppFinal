@@ -1,0 +1,9 @@
+build/
+*.xcodeproj/*
+/Users/stefano/Downloads/CoffeeApp.xcodeproj/project.pbxproj
+/Users/stefano/Downloads/CoffeeApp.xcodeproj/xcshareddata/
+/Users/stefano/Downloads/CoffeeApp.xcodeproj/xcuserdata/
+*.xcworkspace/*
+/Users/stefano/Downloads/CoffeeApp.xcworkspace/contents.xcworkspacedata
+DerivedData/
+.DS_Store
